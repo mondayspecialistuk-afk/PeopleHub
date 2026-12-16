@@ -1,0 +1,8 @@
+{
+  "name": "PeopleHub",
+  "description": "Modern social networking platform with news feed, messaging, video sharing, groups, pages, marketplace, and administrative moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
