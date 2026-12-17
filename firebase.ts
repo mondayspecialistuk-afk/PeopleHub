@@ -1,8 +1,7 @@
 import { initializeApp } from 'firebase/app';
 import { getAuth } from 'firebase/auth';
 import { doc, getDocFromServer, getFirestore } from 'firebase/firestore';
-import firebaseConfig from '../firebase-applet-config.json';
-
+import firebaseConfig from "./firebase-applet-config.json";
 export const OWNER_EMAIL = 'mondayspecialist.uk@gmail.com';
 
 const app = initializeApp(firebaseConfig);
